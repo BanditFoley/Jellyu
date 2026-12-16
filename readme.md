@@ -1,8 +1,6 @@
-========================================================================
 
- JELLYU -USER- UND RECHTEMANAGER FÜR JELLYFIN
- 
-der einfache Weg große Usermengen in Jellyfin zu verwalten
+ JellyU - User und Rechtemanager für Jellyfin \
+ der einfache Weg große Usermengen in Jellyfin zu verwalten
 ========================================================================
 
 
