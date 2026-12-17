@@ -199,7 +199,9 @@ Python eine veraltete Tkinter-Version meldet):
 Führe im Terminal im Ordner "Jellyu" folgenden Befehl aus
 
 (Wichtig: Unter macOS wird bei --add-data ein Doppelpunkt ":" genutzt):
-
+(Für MacOS mit Apple Silicon wird noch ein Comandline tool benötigt,
+einfach das erste build ausführen und fehlschlagen lassen, danach wird die Installation angeboten.
+oder vorab noch xcode-select --install ausführen.
 
  -- Mit .icns-Datei (empfohlen für echtes Mac-Dock-Icon):
 
